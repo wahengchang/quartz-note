@@ -24,7 +24,7 @@ This is a personal Quartz workspace for building a custom, developer-first knowl
 
 - Treat folders as categories; tags as cross-cutting axes.
 - Prefer clear, small components over monoliths.
-- Design for reading speed and navigation clarity.
+- Designer for reading speed and navigation clarity.
 
 ## Next build ideas
 
@@ -35,7 +35,7 @@ This is a personal Quartz workspace for building a custom, developer-first knowl
 
 ## Related
 
-- [[01-Content-Writing/01.wikilinks]]
-- [[02-Layouts/05.backlinks]]
-- [[03-Design/05.custom-css]]
-- [[04-Development/04.making-plugins]]
+- [[Content-Writing/01.wikilinks]]
+- [[Understanding-Layouts/05.backlinks]]
+- [[Designer/05.custom-css]]
+- [[Development/04.making-plugins]]

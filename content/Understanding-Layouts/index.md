@@ -1,5 +1,5 @@
 ---
-title: Understanding Layouts
+title: Understanding Understanding Layouts
 ---
 
 Short overview of this section.
