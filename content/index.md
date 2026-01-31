@@ -31,3 +31,10 @@ This is a personal Quartz workspace for building a custom, developer-first knowl
 - A custom home dashboard with recent notes and a tag heatmap.
 - A slim reading layout for long-form essays.
 - A prompt library view with card-based lists.
+
+## Related
+
+- [[01-Content-Writing/01.wikilinks]]
+- [[02-Layouts/01.explorer-sidebar]]
+- [[03-Design/01.darkmode]]
+- [[04-Development/01.architecture]]
