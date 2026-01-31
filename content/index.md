@@ -32,9 +32,10 @@ This is a personal Quartz workspace for building a custom, developer-first knowl
 - A slim reading layout for long-form essays.
 - A prompt library view with card-based lists.
 
+
 ## Related
 
 - [[01-Content-Writing/01.wikilinks]]
-- [[02-Layouts/01.explorer-sidebar]]
-- [[03-Design/01.darkmode]]
-- [[04-Development/01.architecture]]
+- [[02-Layouts/05.backlinks]]
+- [[03-Design/05.custom-css]]
+- [[04-Development/04.making-plugins]]
